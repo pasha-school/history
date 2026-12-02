@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<title>Русь при Ярославе Мудром</title>
+<rect width="1000" height="760" fill="#f7f4e9"/>
+<g font-family="Arial, sans-serif" fill="#183c38">
+<text x="44" y="61" font-size="41" font-weight="bold">Русь при Ярославе Мудром</text>
+<text x="46" y="98" font-size="22">Места событий § 9   ·   XI век</text>
+<path d="M45 121H955" stroke="#b3c2b4"/>
+<text x="860" y="162" font-size="19">↑ Север</text>
+<path d="M610 230 Q546 240 493 259 T427 330 Q426 380 453 412 T464 513 Q459 542 505 581 T617 643 Q640 663 599 689" fill="none" stroke="#6fa8b6" stroke-width="8" stroke-linecap="round"/>
+<text x="316" y="367" fill="#396e81" font-size="23">Днепр</text>
+<g fill="#234e48" stroke="#fff" stroke-width="3">
+<circle cx="502" cy="175" r="9"/><circle cx="151" cy="492" r="9"/><circle cx="466" cy="485" r="11"/>
+</g>
+<g font-size="25" font-weight="bold">
+<text x="531" y="180">Новгород</text>
+<text x="51" y="466">Перемышль</text>
+<text x="501" y="477">Киев</text>
+</g>
+<g font-size="20">
+<text x="531" y="210">1016 · Правда Ярослава</text>
+<text x="51" y="536">1030–1031</text>
+<text x="51" y="565">Ярослав и Мстислав</text>
+<text x="51" y="594">вернули западные города.</text>
+<text x="501" y="512">1036 · Победа над печенегами</text>
+<text x="501" y="542">1037 · Начало строительства Софии</text>
+<text x="501" y="572">1051 · Иларион стал митрополитом</text>
+</g>
+<path d="M493 499 L493 448 L570 408 H624" fill="none" stroke="#aa643a" stroke-width="2.5"/>
+<path d="M493 490l9 9-9 9-9-9z" fill="#a45730"/>
+<text x="636" y="395" fill="#894327" font-size="23" font-weight="bold">Река Альта</text>
+<text x="636" y="426" font-size="20">1019 · Победа Ярослава</text>
+<text x="636" y="452" font-size="20">над Святополком</text>
+<path d="M45 704H955" stroke="#b3c2b4"/>
+<text x="46" y="737" font-size="19">Схема без масштаба. Ромб отмечает примерный район битвы на Альте.</text>
+</g></svg>

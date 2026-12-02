@@ -1561,6 +1561,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     &lt;select class=&quot;form-select&quot; aria-label=&quot;Выбор темы таймлайна&quot;&gt;
       &lt;option value=&quot;earlyrus&quot;&gt;История России — § 1–4&lt;/option&gt;
       &lt;option value=&quot;rus5to8&quot;&gt;История России — § 5–8&lt;/option&gt;
+      &lt;option value=&quot;rus9&quot;&gt;История России — § 9 · Ярослав Мудрый&lt;/option&gt;
       &lt;option value=&quot;newtopics&quot;&gt;Америка и осень Средневековья — § 20–24&lt;/option&gt;
       &lt;option value=&quot;america&quot;&gt;Америка — § 20&lt;/option&gt;
       &lt;option value=&quot;late&quot;&gt;Европа XIV–XV веков — § 21–22, 24&lt;/option&gt;
@@ -1708,6 +1709,16 @@ html&gt;body{padding:0}&lt;/style&gt;
 (() =&gt; {
   const root = document.getElementById(&#x27;pasha-history-timeline&#x27;);
   const events = [
+    {&quot;year&quot;: 1015, &quot;short&quot;: &quot;Борьба за Киев&quot;, &quot;title&quot;: &quot;Борьба за Киев&quot;, &quot;detail&quot;: &quot;После смерти Владимира его сыновья вступили в борьбу за киевский престол.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1016, &quot;short&quot;: &quot;Правда Ярослава&quot;, &quot;title&quot;: &quot;Правда Ярослава&quot;, &quot;detail&quot;: &quot;Новгородцы получили письменный закон. Он ограничил кровную месть и положил начало Русской Правде. В том же году Ярослав впервые занял Киев.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1019, &quot;short&quot;: &quot;Победа на Альте&quot;, &quot;title&quot;: &quot;Победа на Альте&quot;, &quot;detail&quot;: &quot;Ярослав победил Святополка и вернулся на киевский престол. Позднее он разделил земли с братом Мстиславом по Днепру.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1030, &quot;short&quot;: &quot;Возвращение Перемышля&quot;, &quot;title&quot;: &quot;Возвращение Перемышля&quot;, &quot;detail&quot;: &quot;Ярослав и Мстислав вернули Перемышль и другие западные города, ранее захваченные поляками.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;], &quot;label&quot;: &quot;1030–1031&quot;},
+    {&quot;year&quot;: 1036, &quot;short&quot;: &quot;Ярослав правит один&quot;, &quot;title&quot;: &quot;Ярослав правит один&quot;, &quot;detail&quot;: &quot;После смерти Мстислава Ярослав стал единоличным правителем Руси.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1036, &quot;short&quot;: &quot;Победа над печенегами&quot;, &quot;title&quot;: &quot;Победа над печенегами&quot;, &quot;detail&quot;: &quot;Киевляне, новгородцы и варяги под началом Ярослава разгромили печенегов под Киевом. Южная граница получила передышку примерно на четверть века.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1037, &quot;short&quot;: &quot;Софийский собор&quot;, &quot;title&quot;: &quot;Софийский собор&quot;, &quot;detail&quot;: &quot;В Киеве началось строительство Софийского собора. При соборе собирали книги, переводили и переписывали рукописи.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1046, &quot;short&quot;: &quot;Мир с Византией&quot;, &quot;title&quot;: &quot;Мир с Византией&quot;, &quot;detail&quot;: &quot;После неудачного похода 1043 года Русь заключила мир с Византией.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1051, &quot;short&quot;: &quot;Митрополит Иларион&quot;, &quot;title&quot;: &quot;Митрополит Иларион&quot;, &quot;detail&quot;: &quot;Иларион стал первым уроженцем Руси, избранным киевским митрополитом — главой церкви на Руси.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
+    {&quot;year&quot;: 1054, &quot;short&quot;: &quot;Смерть Ярослава&quot;, &quot;title&quot;: &quot;Смерть Ярослава&quot;, &quot;detail&quot;: &quot;Завершилось княжение Ярослава Мудрого. Власть перешла к его сыновьям.&quot;, &quot;cat&quot;: &quot;neighbors&quot;, &quot;topic&quot;: &quot;rus&quot;, &quot;relatedTopics&quot;: [&quot;rus9&quot;]},
     { year: 941, short: &#x27;Первый поход Игоря&#x27;, title: &#x27;первый поход Игоря на Византию&#x27;, detail: &#x27;Поход закончился поражением. Византийцы применили греческий огонь против русских кораблей.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;rus&#x27;, relatedTopics: [&#x27;rus5to8&#x27;] },
     { year: 944, short: &#x27;Договор Игоря&#x27;, title: &#x27;второй поход Игоря и договор с Византией&#x27;, detail: &#x27;Игорь принял дары византийских послов и заключил новый договор. Он предусматривал торговые пошлины для русских купцов.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;rus&#x27;, relatedTopics: [&#x27;rus5to8&#x27;] },
     { year: 945, short: &#x27;Гибель Игоря&#x27;, title: &#x27;гибель Игоря и начало правления Ольги&#x27;, detail: &#x27;Древляне убили Игоря, когда он вернулся за повторной данью. Ольга стала управлять Русью при малолетнем Святославе и впоследствии упорядочила сбор дани.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;rus&#x27;, relatedTopics: [&#x27;rus5to8&#x27;] },
@@ -1816,7 +1827,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     { year: 988, short: &#x27;Крещение Руси&#x27;, title: &#x27;Крещение Руси&#x27;, detail: &#x27;Единая вера помогала объединить Русь, а союз с богатой христианской Византией укреплял положение князя Владимира.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;rus&#x27; },
     { year: 992, short: &#x27;победа над печенегами&#x27;, title: &#x27;победа Владимира на реке Трубеже&#x27;, detail: &#x27;Князь Владимир Святославич победил печенегов на реке Трубеже.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;rus&#x27;, relatedTopics: [&#x27;europe&#x27;] },
     { year: 1000, label: &#x27;около 1000&#x27;, short: &#x27;викинги в Америке&#x27;, title: &#x27;достижение Винланда&#x27;, detail: &#x27;Викинги достигли побережья Северной Америки примерно за 500 лет до Колумба.&#x27;, cat: &#x27;europe&#x27;, topic: &#x27;europe&#x27; },
-    { year: 1018, short: &#x27;падение Болгарского царства&#x27;, title: &#x27;падение Первого Болгарского царства&#x27;, detail: &#x27;Византия завоевала Болгарию и вновь подчинила большую часть Балкан.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;byzantium&#x27; },
+    { year: 1018, short: &#x27;падение Болгарского царства&#x27;, title: &#x27;падение Первого Болгарского царства&#x27;, detail: &#x27;Византия завоевала Болгарию и вновь подчинила большую часть Балкан.&#x27;, cat: &#x27;neighbors&#x27;, topic: &#x27;byzantium&#x27;, relatedTopics: [&#x27;rus9&#x27;] },
     { year: 1054, short: &#x27;раскол Церкви&#x27;, title: &#x27;раскол христианской Церкви&#x27;, detail: &#x27;Папа римский и патриарх Константинопольский предали друг друга анафеме. Восточных христиан стали называть православными, а западных — католиками.&#x27;, cat: &#x27;society&#x27;, topic: &#x27;society&#x27; },
     { year: 1066, short: &#x27;завоевание Англии&#x27;, title: &#x27;нормандское завоевание Англии&#x27;, detail: &#x27;Герцог Вильгельм Нормандский победил англосаксов и стал королём Англии — Вильгельмом Завоевателем.&#x27;, cat: &#x27;monarchies&#x27;, topic: &#x27;monarchies&#x27;, relatedTopics: [&#x27;europe&#x27;] },
     {&quot;year&quot;: 1077, &quot;short&quot;: &quot;Каносса&quot;, &quot;title&quot;: &quot;хождение Генриха IV в Каноссу&quot;, &quot;detail&quot;: &quot;Генрих IV просил Григория VII снять отлучение от Церкви. Конфликт о назначении епископов ослабил королевскую власть.&quot;, &quot;cat&quot;: &quot;empire&quot;, &quot;topic&quot;: &quot;empire&quot;},
@@ -1865,6 +1876,14 @@ html&gt;body{padding:0}&lt;/style&gt;
     mapSource: &#x27;Yoshida Togo и соавторы; скан Abasaa. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Battles_of_Bun%27ei_and_Koan_map.jpg · общественное достояние · без изменений.&#x27;
   };
   events.forEach(event =&gt; {
+    if (event.topic === &#x27;rus&#x27; &amp;&amp; event.relatedTopics?.includes(&#x27;rus9&#x27;)) {
+      Object.assign(event, {
+        map: &#x27;Карты/Русь при Ярославе Мудром.svg&#x27;,
+        mapAlt: &#x27;Схема событий в Новгороде, Киеве, у реки Альты и на западной границе Руси&#x27;,
+        mapCaption: &#x27;Найди Новгород, где появилась Правда Ярослава, и Киев, который князь защитил от печенегов.&#x27;,
+        mapSource: &#x27;По § 9 учебника В. Р. Мединского и А. В. Торкунова «История России», 6 класс, с. 43–49.&#x27;
+      });
+    }
     if (event.year === 1453 &amp;&amp; event.topic === &#x27;byzantium&#x27;) {
       event.topic = &#x27;ottomans&#x27;; event.cat = &#x27;ottomans&#x27;; event.relatedTopics = [&#x27;byzantium&#x27;];
       event.detail = &#x27;29 мая войска Мехмеда II захватили Константинополь. Константин XI погиб при обороне. Византийская империя прекратила существование; город стал столицей османов.&#x27;;
